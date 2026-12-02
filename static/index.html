@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emmanuel Ikwuje | Software Engineer, Aspiring AI Engineer</title>
+<meta name="description" content="Portfolio of Emmanuel Ikwuje: Python and TypeScript projects in backend engineering, databases and APIs, with a growing focus on AI engineering.">
+<meta name="theme-color" content="#0e1a24">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Emmanuel Ikwuje | Software Engineer, Aspiring AI Engineer">
+<meta property="og:description" content="Backend, databases, APIs and AI engineering projects, with the real status of each one.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e1a24'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='800' fill='%23fff' text-anchor='middle'%3EEI%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Ikwuje","jobTitle":"Software Engineer","sameAs":["https://github.com/emmanuelikwuje84-oss"]}</script>
+<style>
+:root{color-scheme:light dark;--bg:#eceff1;--sf:#fff;--ink:#0e1a24;--mu:#506070;--ln:#c9d1d8;--ac:#0b6e5f;--ti:#d8ece6;--wa:#0a7a3d;--bt:#fff;
+--sans:"Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--serif:Georgia,"Noto Serif","Times New Roman",serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root:not([data-theme=light]){}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1218;--sf:#121c25;--ink:#e8edf1;--mu:#9aa9b6;--ln:#26343f;--ac:#4fd1b5;--ti:#123a34;--wa:#3fcf7e;--bt:#0b1218}}
+:root[data-theme=dark]{--bg:#0b1218;--sf:#121c25;--ink:#e8edf1;--mu:#9aa9b6;--ln:#26343f;--ac:#4fd1b5;--ti:#123a34;--wa:#3fcf7e;--bt:#0b1218}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(4.5rem + env(safe-area-inset-top,0px));scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.7 var(--serif)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit;text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.w{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-5rem;background:var(--ink);color:var(--bg);padding:.6rem 1rem;z-index:99;font-family:var(--sans)}.skip:focus{top:1rem}
+h1,h2,h3{font-family:var(--sans);line-height:1.1;margin:0;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);font-weight:800}
+h2{font-size:clamp(1.7rem,4.2vw,2.5rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 1rem;max-width:40rem}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--ln);font-family:var(--sans)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:3.6rem}
+.brand{font-weight:800;text-decoration:none;letter-spacing:-.02em}
+.tg{background:none;border:1px solid var(--ln);color:inherit;font:600 .9rem var(--sans);padding:.5rem .9rem;border-radius:6px;min-height:2.5rem}
+.nv{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--ln);padding:.5rem 1.25rem 1rem}
+.nv.open{display:grid}
+.nv a{padding:.7rem 0;text-decoration:none;font-weight:600;border-bottom:1px solid var(--ln)}
+.nv a[aria-current=true]{color:var(--ac)}
+@media(min-width:860px){.tg{display:none}.nv{display:flex;position:static;border:0;padding:0;gap:1.6rem;background:none}.nv a{border:0;padding:.3rem 0;font-size:.95rem}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.7rem 1.4rem;border:2px solid var(--ink);border-radius:6px;font:700 1rem var(--sans);text-decoration:none;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.p{background:var(--ac);border-color:var(--ac);color:var(--bt)}.btn.p:hover{filter:brightness(1.1);background:var(--ac);color:var(--bt)}
+.btn.g{background:var(--wa);border-color:var(--wa);color:var(--bt)}.btn.g:hover{background:var(--wa);color:var(--bt);filter:brightness(1.1)}
+.row{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero{padding-block:clamp(2.5rem,8vw,6rem) clamp(3rem,7vw,5rem);display:grid;gap:2.5rem}
+@media(min-width:920px){.hero{grid-template-columns:1.2fr 1fr;align-items:center;gap:4rem}}
+.role{font:600 1.05rem var(--sans);color:var(--ac);margin:0 0 1rem}
+.lead{font-size:1.2rem;color:var(--mu);margin:1.25rem 0 1.75rem}
+.led{background:var(--sf);border:1px solid var(--ln);border-radius:8px;overflow:hidden;font-family:var(--sans)}
+.led h2{font-size:1rem;padding:.9rem 1.1rem;border-bottom:1px solid var(--ln);letter-spacing:0;font-weight:700}
+.scroll{overflow-x:auto}
+.led table{border-collapse:collapse;width:100%;font:.85rem/1.4 var(--mono)}
+.led th,.led td{padding:.6rem 1.1rem;text-align:right;white-space:nowrap}
+.led th:first-child,.led td:first-child{text-align:left}
+.led thead th{font:600 .8rem var(--sans);color:var(--mu);border-bottom:1px solid var(--ln)}
+.led tbody tr+tr td{border-top:1px solid var(--ln)}
+.led td.d{color:#b3261e}.led td.c{color:var(--wa)}
+.led p{font:.85rem/1.5 var(--sans);color:var(--mu);margin:0;padding:.9rem 1.1rem;border-top:1px solid var(--ln);background:var(--ti);max-width:none}
+section.s{padding-block:clamp(3.5rem,8vw,6rem);border-top:1px solid var(--ln)}
+.sh{margin-bottom:2.25rem}.sh p{color:var(--mu);margin:.9rem 0 0}
+.grid{display:grid;gap:1.5rem}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr;gap:2.5rem 3rem}}
+.g h3{margin-bottom:.7rem}
+.t{list-style:none;margin:0 0 .6rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem;font-family:var(--sans)}
+.t li{font-size:.88rem;font-weight:600;padding:.25rem .65rem;border:1px solid var(--ink);border-radius:4px}
+.t.l li{border-style:dashed;border-color:var(--mu);color:var(--mu);font-weight:500}
+.key{font:.9rem var(--sans);color:var(--mu)}
+.pj{display:grid;gap:1.25rem;padding-block:2.5rem;border-top:1px solid var(--ln)}
+@media(min-width:900px){.pj{grid-template-columns:13rem 1fr;gap:3rem}}
+.st{display:inline-flex;align-items:center;gap:.5rem;font:700 .9rem var(--sans)}
+.st::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:currentColor}
+.st.dep{color:var(--wa)}.st.dev{color:var(--ac)}.st.pl{color:var(--mu)}.st.pl::before{background:none;border:2px solid currentColor}
+.pj dl{margin:1.25rem 0 0;display:grid;gap:1.1rem}
+.pj dt{font:700 .95rem var(--sans);margin-bottom:.15rem}.pj dd{margin:0;max-width:42rem}
+.flow{list-style:none;padding:0;margin:.4rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem;font:.82rem var(--mono)}
+.flow li{background:var(--sf);border:1px solid var(--ln);padding:.3rem .6rem;border-radius:4px}
+.flow li+li::before{content:"\203A";margin-right:.5rem;color:var(--ac);font-weight:700}
+.lk{display:flex;flex-wrap:wrap;gap:1.25rem;font:700 1rem var(--sans)}.lk a{color:var(--ac)}
+.more{columns:2 16rem;gap:2rem;list-style:none;padding:0;margin:1rem 0 0;font-family:var(--sans)}.more li{margin-bottom:.5rem}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;gap:.25rem;padding:1.25rem 0 1.25rem 1.5rem;border-left:3px solid var(--ln);position:relative}
+.tl li::before{content:"";position:absolute;left:-.55rem;top:1.65rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--bg);border:3px solid var(--mu)}
+.tl li.done::before{background:var(--ac);border-color:var(--ac)}.tl li.now{border-left-color:var(--ac)}.tl li.now::before{border-color:var(--ac)}
+.tl b{font:700 1.05rem var(--sans)}.tl small{font:.88rem var(--sans);color:var(--mu)}.tl span{max-width:40rem}
+@media(min-width:900px){.tl{grid-template-columns:repeat(2,1fr);column-gap:4rem}}
+.ph{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.ph li{padding:1.1rem 0;border-top:1px solid var(--ln)}.ph b{display:block;font:700 1.1rem var(--sans);margin-bottom:.2rem}
+@media(min-width:760px){.ph{grid-template-columns:1fr 1fr;column-gap:3rem}}
+.ct{background:var(--ink);color:var(--bg)}
+.ct .sh p{color:inherit;opacity:.8}
+.ct .btn{border-color:var(--bg)}.ct .btn:hover{background:var(--bg);color:var(--ink)}.ct .btn.g{background:var(--wa);border-color:var(--wa);color:#06210f}
+.ct a.u{font-weight:700}
+.ft{padding-block:2.5rem;font:.95rem/1.6 var(--sans);border-top:1px solid var(--ln)}
+.ft .w{display:grid;gap:1.5rem}@media(min-width:760px){.ft .w{grid-template-columns:1.4fr 1fr 1fr}}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}.ft p{color:var(--mu);margin:.3rem 0 0}
+.js .rv{opacity:0;transition:opacity .6s}.js .rv.in{opacity:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transition:none}.btn{transition:none}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="w bar">
+<a class="brand" href="#top">Emmanuel Ikwuje</a>
+<button class="tg" type="button" aria-expanded="false" aria-controls="nv">Menu</button>
+<nav class="nv" id="nv" aria-label="Primary"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#philosophy">Approach</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<div class="w hero" id="top">
+<div>
+<p class="role">Software Engineer | Aspiring AI Engineer</p>
+<h1>I build backends I can explain, test and trust.</h1>
+<p class="lead">I work in Python and TypeScript on APIs, databases and secure application logic, and I’m moving that foundation toward AI-powered software. This portfolio shows what I’ve built and what state each project is really in.</p>
+<div class="row"><a class="btn p" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a><span data-opt><a class="btn" data-l="cv" download>Download CV</a></span></div>
+</div>
+<div class="led" role="group" aria-labelledby="ledt">
+<h2 id="ledt">How BraveBank records a transfer</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Entry</th><th scope="col">Direction</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+<tbody><tr><td>Sender</td><td class="d">debit</td><td>50,000.00</td><td>45,000.00</td></tr><tr><td>Receiver</td><td class="c">credit</td><td>12,000.00</td><td>17,000.00</td></tr></tbody></table></div>
+<p>Illustrative example of the double-entry ledger design used in my BraveBank prototype. Amounts are made up.</p>
+</div>
+</div>
+
+<section class="s" id="about"><div class="w rv">
+<div class="sh"><h2>About</h2></div>
+<p>I’m a software engineer early in my career. I started with Python fundamentals in July 2026 and have spent the months since building real applications instead of only following tutorials: command-line programs, a full-stack banking prototype with a PostgreSQL ledger, and an AI platform in TypeScript.</p>
+<p>I’m drawn to backend engineering and databases because that is where software has to be correct. My longer-term goal is AI engineering: building useful, reliable and scalable AI-powered applications on top of solid software foundations.</p>
+<p>I don’t have professional employment experience yet, and this site doesn’t pretend otherwise. I’m looking for internships, entry-level roles and collaborations where I can learn from experienced engineers and contribute real work.</p>
+</div></section>
+
+<section class="s" id="expertise"><div class="w rv">
+<div class="sh"><h2>Technical expertise</h2><p class="key">Solid outlines are technologies I’ve used in my projects. Dashed outlines are things I’m learning or exploring.</p></div>
+<div class="grid two">
+<div class="g"><h3>Programming languages</h3><ul class="t"><li>Python</li><li>TypeScript</li><li>JavaScript (ES modules)</li><li>HTML and CSS</li></ul></div>
+<div class="g"><h3>Backend development</h3><ul class="t"><li>FastAPI</li><li>Express</li><li>Pydantic</li><li>JWT and Argon2 authentication</li><li>REST APIs</li></ul></div>
+<div class="g"><h3>Frontend development</h3><ul class="t"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Vanilla JavaScript</li></ul></div>
+<div class="g"><h3>Databases</h3><ul class="t"><li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic migrations</li><li>Neon</li></ul></div>
+<div class="g"><h3>AI and machine learning</h3><ul class="t l"><li>Machine learning fundamentals</li><li>scikit-learn</li><li>LLM APIs (Gemini SDK)</li></ul></div>
+<div class="g"><h3>Developer tools</h3><ul class="t"><li>Git and GitHub</li><li>pytest</li><li>Vite</li><li>Bun</li></ul></div>
+<div class="g"><h3>Cloud and DevOps</h3><ul class="t"><li>Render</li><li>Neon PostgreSQL</li><li>Docker Compose</li></ul><ul class="t l"><li>CI/CD with GitHub Actions</li></ul></div>
+<div class="g"><h3>Engineering practices</h3><ul class="t"><li>Layered architecture</li><li>Database migrations</li><li>Automated tests</li><li>Secure authentication</li></ul><ul class="t l"><li>System design at scale</li></ul></div>
+</div></div></section>
+
+<section class="s" id="projects"><div class="w rv">
+<div class="sh"><h2>Featured projects</h2><p>Every project lists its real status. Planned work is labelled as planned and is not presented as built.</p></div>
+
+<article class="pj"><div><span class="st dep">Deployed prototype</span></div><div>
+<h3>BraveBank</h3>
+<p>A full-stack simulated Nigerian digital banking application. It is a prototype: balances, transfers, cards and bill payments are simulated and no real money moves.</p>
+<dl>
+<dt>Problem</dt><dd>Banking logic has to be exact. I wanted to practise building money handling, authentication and an auditable record of every change, without real funds at risk.</dd>
+<dt>Architecture</dt><dd><ol class="flow" aria-label="Request path"><li>Browser (vanilla JS modules)</li><li>FastAPI routers</li><li>Services (ledger, OTP, email)</li><li>SQLAlchemy models</li><li>PostgreSQL on Neon</li></ol></dd>
+<dt>Engineering decisions</dt><dd>Money stored as NUMERIC(18,2) and handled with Python Decimal, never floats. Double-entry style ledger rows record the balance before and after each change. Transactions carry idempotency keys. Passwords and PINs are hashed with Argon2, sessions use HttpOnly cookies with CSRF protection, and OTPs are hashed, expire and are rate limited. Alembic manages the 18-table schema, and a pytest suite runs against an isolated database.</dd>
+<dt>Technologies</dt><dd>Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, Pydantic, PyJWT, Argon2, pytest, JavaScript, HTML, CSS, Render, Neon</dd>
+</dl>
+<p class="lk"><a href="https://bravebank-frontend.onrender.com" target="_blank" rel="noopener noreferrer">Open live prototype</a><a href="https://github.com/emmanuelikwuje84-oss/BRAVE-BANK" target="_blank" rel="noopener noreferrer">View code on GitHub</a></p>
+</div></article>
+
+<article class="pj"><div><span class="st dev">In development</span></div><div>
+<h3>Exclusive AI</h3>
+<p>A unified AI platform with a local Android developer studio, built in TypeScript. It is still under active development and has no live deployment yet.</p>
+<dl>
+<dt>Problem</dt><dd>Bring AI assistance and an Android development workspace together in one tool instead of switching between several.</dd>
+<dt>Architecture</dt><dd><ol class="flow" aria-label="Stack layers"><li>React 19 and Vite frontend</li><li>Express server</li><li>PostgreSQL</li><li>Gemini SDK</li></ol></dd>
+<dt>Engineering decisions</dt><dd>One TypeScript codebase across client and server, an in-browser Monaco code editor, and Docker Compose for a reproducible local setup.</dd>
+<dt>Technologies</dt><dd>TypeScript, React, Vite, Tailwind CSS, Express, PostgreSQL, Docker Compose, Monaco Editor</dd>
+</dl>
+<p class="lk"><a href="https://github.com/emmanuelikwuje84-oss/Exclusive--AI" target="_blank" rel="noopener noreferrer">View code on GitHub</a></p>
+</div></article>
+
+<article class="pj"><div><span class="st pl">Planned</span></div><div>
+<h3>Customer Support Ticket Triager</h3>
+<p>A Python project to classify and route customer support tickets with machine learning. Nothing is built yet, so there is no repository or demo to link.</p>
+<dl><dt>Intended stack</dt><dd>Python, FastAPI, scikit-learn, SQLAlchemy</dd></dl>
+</div></article>
+
+<div class="pj"><div><h3>More work</h3></div><div>
+<p>Smaller repositories from my learning path, mostly Python command-line programs.</p>
+<ul class="more">
+<li><a href="https://github.com/emmanuelikwuje84-oss/THE-AI-FORGE" target="_blank" rel="noopener noreferrer">THE-AI-FORGE</a>: my AI engineering study workspace and progress journal</li>
+<li><a href="https://github.com/emmanuelikwuje84-oss/Ikwuje-CLI-Chatbot" target="_blank" rel="noopener noreferrer">Ikwuje-CLI-Chatbot</a></li>
+<li><a href="https://github.com/emmanuelikwuje84-oss/Todo-Chatbot" target="_blank" rel="noopener noreferrer">Todo-Chatbot</a></li>
+<li><a href="https://github.com/emmanuelikwuje84-oss/ticket-creator" target="_blank" rel="noopener noreferrer">ticket-creator</a></li>
+<li><a href="https://github.com/emmanuelikwuje84-oss/school_mangement_system" target="_blank" rel="noopener noreferrer">school_mangement_system</a></li>
+<li><a href="https://github.com/emmanuelikwuje84-oss/simple_calculator" target="_blank" rel="noopener noreferrer">simple_calculator</a></li>
+</ul></div></div>
+</div></section>
+
+<section class="s" id="journey"><div class="w rv">
+<div class="sh"><h2>Engineering journey</h2><p>Learning milestones, in the order I reached them. Filled markers are work I’ve completed and applied; outlined markers are still in progress.</p></div>
+<ol class="tl">
+<li class="done"><small>July 2026</small><b>Python foundations</b><span>Started with fundamentals and small programs such as a calculator.</span></li>
+<li class="done"><small>September to October 2026</small><b>Object-oriented programming</b><span>Modelled real systems in command-line projects, including a todo chatbot and a school management system.</span></li>
+<li class="done"><small>December 2026</small><b>Backend and API development</b><span>Built BraveBank’s FastAPI service with validated schemas and token-based authentication.</span></li>
+<li class="done"><small>December 2026</small><b>Database engineering</b><span>Designed an 18-table PostgreSQL schema with migrations and a ledger model.</span></li>
+<li class="done"><small>December 2026</small><b>Deployment</b><span>Deployed the BraveBank frontend on Render with a Neon PostgreSQL database.</span></li>
+<li class="now"><small>In progress</small><b>Software architecture</b><span>Practising layered design and separation of concerns across larger codebases.</span></li>
+<li class="now"><small>In progress</small><b>AI engineering</b><span>Working through an AI engineering curriculum and building Exclusive AI.</span></li>
+</ol>
+</div></section>
+
+<section class="s" id="philosophy"><div class="w rv">
+<div class="sh"><h2>Engineering approach</h2></div>
+<ul class="ph">
+<li><b>Understand the problem first</b>I write down what needs to be true before I write code.</li>
+<li><b>Design before implementing</b>Data models and boundaries come before features.</li>
+<li><b>Maintainable code</b>Small modules with clear names that I can read again in six months.</li>
+<li><b>Security by default</b>Hashed secrets, validated input and limited access from the start.</li>
+<li><b>Know the database</b>Constraints, migrations and transactions are part of the design.</li>
+<li><b>Test and debug</b>Automated tests where it matters, and patient debugging when it breaks.</li>
+<li><b>Learn through projects</b>Real applications teach more than isolated exercises.</li>
+<li><b>Solve real problems</b>Software earns its place by being useful to someone.</li>
+</ul>
+</div></section>
+
+<section class="s ct" id="contact"><div class="w rv">
+<div class="sh"><h2>Get in touch</h2><p>The fastest way to reach me is WhatsApp. I’m open to internships, entry-level roles and engineering collaborations.</p></div>
+<div class="row"><a class="btn g" data-l="whatsapp">Message me on WhatsApp</a><a class="btn" data-l="email">Send an email</a></div>
+<p style="margin-top:1.5rem">WhatsApp: <span data-t="wa"></span><br>Email: <a class="u" data-l="email" data-t="email"></a><br><span data-opt>LinkedIn: <a class="u" data-l="linkedin">Emmanuel Ikwuje</a><br></span>GitHub: <a class="u" data-l="github">emmanuelikwuje84-oss</a></p>
+<noscript><p>Enable JavaScript to use the contact buttons, or email emmanuelikwuje84@gmail.com.</p></noscript>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+<div><strong>Emmanuel Ikwuje</strong><p>Software Engineer | Aspiring AI Engineer</p><p>Building reliable software, one project at a time.</p></div>
+<nav aria-label="Footer"><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<ul><li><a data-l="github">GitHub</a></li><li><a data-l="whatsapp">WhatsApp</a></li><li><a data-l="email">Email</a></li><li data-opt><a data-l="linkedin">LinkedIn</a></li><li>© <span id="yr"></span> Emmanuel Ikwuje</li></ul>
+</div></footer>
+<script>
+/* Edit this block only. Leave linkedin or cv as null to hide those links. */
+const SITE={email:"emmanuelikwuje84@gmail.com",subject:"Portfolio enquiry",
+wa:{number:"2349122147173",display:"+234 912 214 7173",msg:"Hello Emmanuel, I found your engineering portfolio and would like to get in touch."},
+github:"https://github.com/emmanuelikwuje84-oss",linkedin:null,cv:null};
+const L={whatsapp:/^\d{8,15}$/.test(SITE.wa.number)?"https://wa.me/"+SITE.wa.number+"?text="+encodeURIComponent(SITE.wa.msg):null,
+email:SITE.email?"mailto:"+SITE.email+"?subject="+encodeURIComponent(SITE.subject):null,github:SITE.github,linkedin:SITE.linkedin,cv:SITE.cv};
+document.querySelectorAll("[data-l]").forEach(a=>{const h=L[a.dataset.l];if(!h){(a.closest("[data-opt]")||a).remove();return}
+a.href=h;if(/^https?:/.test(h)){a.target="_blank";a.rel="noopener noreferrer"}});
+document.querySelectorAll("[data-t=wa]").forEach(e=>e.textContent=SITE.wa.display);
+document.querySelectorAll("[data-t=email]").forEach(e=>e.textContent=SITE.email);
+document.getElementById("yr").textContent=new Date().getFullYear();
+const b=document.querySelector(".tg"),n=document.getElementById("nv");
+const shut=()=>{n.classList.remove("open");b.setAttribute("aria-expanded","false")};
+b.onclick=()=>b.setAttribute("aria-expanded",n.classList.toggle("open"));
+n.onclick=e=>{if(e.target.tagName==="A")shut()};
+addEventListener("keydown",e=>{if(e.key==="Escape")shut()});
+if("IntersectionObserver"in window){
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(e=>ro.observe(e));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)n.querySelectorAll("a").forEach(a=>a.setAttribute("aria-current",String(a.getAttribute("href")==="#"+e.target.id)))}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("section.s").forEach(s=>so.observe(s));
+}else document.querySelectorAll(".rv").forEach(e=>e.classList.add("in"));
+</script>
+</body>
+</html>
