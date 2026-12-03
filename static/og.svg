@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Emmanuel Ikwuje, AI Engineer, Python Developer, Backend Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080F"/><stop offset="60%" stop-color="#070C16"/><stop offset="100%" stop-color="#0A1220"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 40) scale(520 420)">
+      <stop offset="0%" stop-color="#2E6BFF" stop-opacity=".45"/><stop offset="100%" stop-color="#0A1020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 620) scale(460 400)">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity=".38"/><stop offset="100%" stop-color="#0A1020" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#8FB6FF" stroke-width="1" stroke-opacity=".55"/>
+    </pattern>
+    <linearGradient id="accent" x1="80" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EA8FF"/><stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity=".05"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+
+  <text x="80" y="180" font-family="JetBrains Mono, monospace" font-size="22" letter-spacing="5" fill="#6E9AD8">AI ENGINEER / PYTHON DEVELOPER / BACKEND ENGINEER</text>
+  <text x="76" y="300" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-2" fill="#F2F6FC">Emmanuel Ikwuje</text>
+  <rect x="80" y="340" width="180" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="80" y="420" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#93A2B8">AI-powered applications, built end to end.</text>
+  <text x="80" y="520" font-family="JetBrains Mono, monospace" font-size="20" fill="#5B7089">emmanuel-ikwuje-portfolio.onrender.com</text>
+
+  <rect x="960" y="230" width="170" height="170" rx="40" fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity=".8"/>
+  <text x="1045" y="342" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-3" fill="url(#accent)">EI</text>
+</svg>
