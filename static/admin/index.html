@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Portfolio admin — project logos and profile photograph</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="bar">
+  <div class="bar-inner">
+    <p class="eyebrow">Portfolio admin</p>
+    <h1>Logos &amp; photograph</h1>
+    <p class="bar-note">
+      Uploads are committed to <code>emmanuelikwuje84-oss/portfolio_website</code> on the
+      <code>main</code> branch. Render redeploys automatically, usually within a minute.
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="card" id="auth-card">
+    <h2 class="card-title">GitHub access</h2>
+    <p class="card-note">
+      Paste a fine-grained personal access token for the portfolio repository with
+      <strong>Contents: Read and write</strong>. It is kept in this browser only
+      (<code>localStorage</code>) and is never sent anywhere except api.github.com.
+    </p>
+    <div class="row">
+      <input type="password" id="token" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+      <button class="btn btn-primary" id="save-token">Save token</button>
+      <button class="btn btn-ghost" id="forget-token">Forget</button>
+    </div>
+    <p class="status" id="auth-status" role="status"></p>
+  </section>
+
+  <section class="card">
+    <h2 class="card-title">Project logos</h2>
+    <p class="card-note">
+      Each project has its own logo. Replace one and the matching card on the public site
+      updates after the deploy. PNG, JPEG, WebP or SVG, up to 2&nbsp;MB.
+    </p>
+
+    <div class="grid" id="logo-grid">
+      <article class="tile" data-slug="bravebank" data-label="BraveBank">
+        <div class="preview"><img alt="BraveBank logo preview"></div>
+        <div class="tile-body">
+          <h3>BraveBank</h3>
+          <p class="path">img/logos/bravebank.svg</p>
+          <div class="actions">
+            <label class="btn file">Choose file<input type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"></label>
+            <button class="btn btn-primary" data-action="upload">Upload</button>
+            <button class="btn btn-ghost" data-action="remove">Remove</button>
+          </div>
+          <p class="status" role="status"></p>
+        </div>
+      </article>
+
+      <article class="tile" data-slug="exclusive-ai" data-label="Exclusive AI">
+        <div class="preview"><img alt="Exclusive AI logo preview"></div>
+        <div class="tile-body">
+          <h3>Exclusive AI</h3>
+          <p class="path">img/logos/exclusive-ai.svg</p>
+          <div class="actions">
+            <label class="btn file">Choose file<input type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"></label>
+            <button class="btn btn-primary" data-action="upload">Upload</button>
+            <button class="btn btn-ghost" data-action="remove">Remove</button>
+          </div>
+          <p class="status" role="status"></p>
+        </div>
+      </article>
+
+      <article class="tile" data-slug="ai-forge" data-label="AI Forge">
+        <div class="preview"><img alt="AI Forge logo preview"></div>
+        <div class="tile-body">
+          <h3>AI Forge</h3>
+          <p class="path">no logo uploaded — showing a neutral placeholder</p>
+          <div class="actions">
+            <label class="btn file">Choose file<input type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"></label>
+            <button class="btn btn-primary" data-action="upload">Upload</button>
+            <button class="btn btn-ghost" data-action="remove">Remove</button>
+          </div>
+          <p class="status" role="status"></p>
+        </div>
+      </article>
+
+      <article class="tile" data-slug="portfolio" data-label="Portfolio Website">
+        <div class="preview"><img alt="Portfolio logo preview"></div>
+        <div class="tile-body">
+          <h3>Portfolio Website</h3>
+          <p class="path">img/logos/portfolio.svg</p>
+          <div class="actions">
+            <label class="btn file">Choose file<input type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"></label>
+            <button class="btn btn-primary" data-action="upload">Upload</button>
+            <button class="btn btn-ghost" data-action="remove">Remove</button>
+          </div>
+          <p class="status" role="status"></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="card-title">Profile photograph</h2>
+    <p class="card-note">
+      Replacing this does not touch the hero frame. The frame shape is CSS, so a new photograph
+      keeps the same asymmetric rounded treatment.
+    </p>
+
+    <div class="grid">
+      <article class="tile" data-slug="portrait" data-label="Profile photograph" data-portrait="1">
+        <div class="preview preview-photo"><img alt="Profile photograph preview"></div>
+        <div class="tile-body">
+          <h3>Hero portrait</h3>
+          <p class="path">img/portrait.webp</p>
+          <div class="actions">
+            <label class="btn file">Choose file<input type="file" accept="image/png,image/jpeg,image/webp"></label>
+            <button class="btn btn-primary" data-action="upload">Replace</button>
+            <button class="btn btn-ghost" data-action="remove">Revert</button>
+          </div>
+          <p class="status" role="status"></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <p class="foot">
+    <a href="../">← Back to the site</a>
+  </p>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>
