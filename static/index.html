@@ -36,7 +36,14 @@
   "url": "https://emmanuel-ikwuje-portfolio.onrender.com/",
   "email": "mailto:emmanuelikwuje84@gmail.com",
   "address": { "@type": "PostalAddress", "addressCountry": "NG" },
-  "sameAs": ["https://github.com/emmanuelikwuje84-oss"],
+  "sameAs": [
+    "https://github.com/emmanuelikwuje84-oss",
+    "https://www.linkedin.com/in/ikwuje-emmanuel-a7a666453/"
+  ],
+  "alumniOf": {
+    "@type": "EducationalOrganization",
+    "name": "National Academy, Otukpo"
+  },
   "knowsAbout": [
     "Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic",
     "TypeScript", "React", "Large Language Models", "AI application development"
@@ -164,25 +171,28 @@
       <div class="about-grid">
         <div class="about-copy reveal">
           <p>
-            I'm an AI engineer and Python developer. My work sits where backend engineering meets
-            applied AI: FastAPI services, PostgreSQL data models that have to stay correct,
-            TypeScript interfaces, and language models wired in where they earn their place.
+            I'm Emmanuel Ikwuje, an AI engineer focused on building practical intelligent
+            applications and reliable software systems. My work spans artificial intelligence,
+            Python development, backend engineering, API integration and database systems.
           </p>
           <p>
-            Most of what I know comes from finishing whole applications rather than isolated
-            exercises. <strong>BraveBank</strong> is a banking prototype with a double-entry ledger,
-            eighteen tables and a tested authentication flow. <strong>Exclusive AI</strong> is a
-            TypeScript platform that puts an AI workspace and an Android development studio in one
-            place. Building them meant solving the parts that never make the demo: migrations,
-            idempotent transfers, session security, provider abstraction and deployment that
-            survives a cold start.
+            I approach engineering through implementation. I learn by taking a system apart,
+            understanding how it behaves beneath the surface, and rebuilding it until I can explain
+            every decision: how the schema holds together, where a request can fail, and what
+            happens when a model provider returns nothing useful. Most of what I know came from
+            finishing whole applications rather than following tutorials.
           </p>
           <p>
-            I care about the details that make software trustworthy. Money is stored as
-            <code>NUMERIC(18,2)</code> and handled with <code>Decimal</code>, never floats.
-            Permissions are enforced on the server, not hidden in the interface. A failed model call
-            returns something useful instead of a blank screen. Tests describe behaviour, so a change
-            that breaks a rule fails loudly.
+            That work sits in three places. <strong>BraveBank</strong> is a digital banking prototype
+            with a double-entry ledger, eighteen tables and a tested authentication flow.
+            <strong>Exclusive AI</strong> pairs a model-backed assistant with an Android development
+            studio. <strong>The AI Forge</strong> is where the study happens: a twenty-phase
+            curriculum, a roadmap with completion gates, and a progress journal that records only
+            work actually finished.
+          </p>
+          <p>
+            My goal is to build, deploy and operate meaningful software products while continuously
+            strengthening the engineering behind them.
           </p>
 
           <h3 class="sub-heading">What I do</h3>
@@ -196,31 +206,41 @@
           </ul>
         </div>
 
-        <aside class="card glance reveal" aria-label="At a glance">
-          <h3>At a glance</h3>
-          <dl>
-            <div>
-              <dt>Based in</dt>
-              <dd>Nigeria</dd>
+        <div class="about-aside">
+          <aside class="card glance reveal" aria-label="At a glance">
+            <h3>At a glance</h3>
+            <dl>
+              <div>
+                <dt>Focus</dt>
+                <dd>AI engineering &amp; backend systems</dd>
+              </div>
+              <div>
+                <dt>Building</dt>
+                <dd>BraveBank &middot; Exclusive AI</dd>
+              </div>
+              <div>
+                <dt>Studying</dt>
+                <dd>The AI Forge curriculum</dd>
+              </div>
+            </dl>
+            <a class="card-link" href="#projects">
+              See the work
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </aside>
+
+          <aside class="card education reveal" aria-label="Education">
+            <h3>Education</h3>
+            <div class="edu-item">
+              <p class="edu-school">National Academy, Otukpo</p>
+              <p class="edu-meta">WAEC &middot; completed 2025</p>
             </div>
-            <div>
-              <dt>Focus</dt>
-              <dd>AI engineering &amp; backend systems</dd>
+            <div class="edu-item">
+              <p class="edu-school">Learn2Earn Nigeria</p>
+              <p class="edu-meta">Learning and development</p>
             </div>
-            <div>
-              <dt>Building</dt>
-              <dd>BraveBank &middot; Exclusive AI</dd>
-            </div>
-            <div>
-              <dt>Studying</dt>
-              <dd>AI engineering curriculum</dd>
-            </div>
-          </dl>
-          <a class="card-link" href="#projects">
-            See the work
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </aside>
+          </aside>
+        </div>
       </div>
     </div>
   </section>
@@ -398,7 +418,7 @@
 
             <ul class="chips" role="list">
               <li>TypeScript</li><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Express</li>
-              <li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>Monaco Editor</li>
+              <li>FastAPI</li><li>PostgreSQL</li><li>Gemini API</li><li>Docker</li><li>Monaco Editor</li>
             </ul>
           </div>
         </div>
@@ -686,6 +706,7 @@
           <ul class="link-list" role="list">
             <li><a href="https://github.com/emmanuelikwuje84-oss" target="_blank" rel="noopener noreferrer">GitHub <span class="link-meta">emmanuelikwuje84-oss</span></a></li>
             <li><a href="https://emmanuel-ikwuje-portfolio.onrender.com" target="_blank" rel="noopener noreferrer">Portfolio <span class="link-meta">this site</span></a></li>
+            <li><a href="https://www.linkedin.com/in/ikwuje-emmanuel-a7a666453/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="link-meta">ikwuje-emmanuel</span></a></li>
             <li><a href="mailto:emmanuelikwuje84@gmail.com">Email <span class="link-meta">emmanuelikwuje84@gmail.com</span></a></li>
           </ul>
         </div>
@@ -720,6 +741,7 @@
       <a href="https://github.com/emmanuelikwuje84-oss" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
       <a href="https://wa.me/2349122147173" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a>
       <a href="mailto:emmanuelikwuje84@gmail.com" aria-label="Email">Email</a>
+      <a href="https://www.linkedin.com/in/ikwuje-emmanuel-a7a666453/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
     </div>
   </div>
 
