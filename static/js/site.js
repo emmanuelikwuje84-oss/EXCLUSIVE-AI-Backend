@@ -175,3 +175,46 @@
     }, 520);
   }, HOLD);
 })();
+
+
+/* ---------- project logos + portrait, managed from /admin/ ---------- */
+(function () {
+  var chips = document.querySelectorAll('.project-logo[data-logo]');
+  if (!chips.length) return;
+
+  function showMark(chip) {
+    var img = chip.querySelector('img');
+    if (img) { img.removeAttribute('src'); img.hidden = true; }
+  }
+
+  function setLogo(chip, url) {
+    var img = chip.querySelector('img');
+    if (!img) return;
+    if (!url) { showMark(chip); return; }
+    img.onload = function () { img.hidden = false; };
+    img.onerror = function () { showMark(chip); };
+    img.src = url;
+    img.hidden = false;
+  }
+
+  fetch('js/logos.json?v=5', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      if (!data) return;
+      var logos = data.logos || {};
+      for (var i = 0; i < chips.length; i++) {
+        var slug = chips[i].getAttribute('data-logo');
+        if (Object.prototype.hasOwnProperty.call(logos, slug)) setLogo(chips[i], logos[slug]);
+      }
+      if (data.portrait) {
+        var img = document.querySelector('.hero-portrait img');
+        var picture = img && img.closest('picture');
+        if (img && picture) {
+          var sources = picture.querySelectorAll('source');
+          for (var j = 0; j < sources.length; j++) sources[j].parentNode.removeChild(sources[j]);
+          img.src = data.portrait;
+        }
+      }
+    })
+    .catch(function () { /* keep the logos already in the markup */ });
+})();
