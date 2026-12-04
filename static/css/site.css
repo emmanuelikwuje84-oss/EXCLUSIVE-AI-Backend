@@ -1126,3 +1126,50 @@ img, svg { display: block; max-width: 100%; }
 @media (min-width: 1024px) and (max-width: 1199px) {
   .hero-portrait { width: min(100%, 22rem); }
 }
+
+/* ---------- availability rotator: static label + cycling phrases ---------- */
+.opento {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .55rem;
+  margin: 0 0 1.15rem;
+  max-width: 100%;
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  line-height: 1.5;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.opento-label { white-space: nowrap; }
+
+/* all phrases share one grid cell, so the box never changes size between
+   transitions: no layout jump, no reflow of the heading underneath */
+.opento-rotator {
+  display: inline-grid;
+  align-items: baseline;
+  min-width: 0;
+}
+.opento-item {
+  grid-area: 1 / 1;
+  color: var(--accent);
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(.4em);
+  transition: opacity .45s ease, transform .45s cubic-bezier(.22, .61, .36, 1);
+}
+.opento-item.is-active { opacity: 1; transform: translateY(0); }
+.opento-item.is-leaving { opacity: 0; transform: translateY(-.4em); }
+
+@media (max-width: 767px) {
+  .opento {
+    flex-direction: column;
+    align-items: center;
+    gap: .15rem;
+    margin-bottom: 1rem;
+    font-size: .75rem;
+    letter-spacing: .1em;
+    text-align: center;
+  }
+  .opento-rotator { justify-items: center; }
+}
