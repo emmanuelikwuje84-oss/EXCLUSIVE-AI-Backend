@@ -153,3 +153,25 @@
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
+
+/* ---- availability rotator: hold each phrase ~2.5s, then fade-and-slide ---- */
+(function () {
+  var rotator = document.querySelector(".opento-rotator");
+  if (!rotator) return;
+  var items = Array.prototype.slice.call(rotator.querySelectorAll(".opento-item"));
+  if (items.length < 2) return;
+
+  var index = 0;
+  var HOLD = 2500;
+
+  window.setInterval(function () {
+    var outgoing = items[index];
+    outgoing.classList.remove("is-active");
+    outgoing.classList.add("is-leaving");
+    index = (index + 1) % items.length;
+    items[index].classList.add("is-active");
+    window.setTimeout(function () {
+      outgoing.classList.remove("is-leaving");
+    }, 520);
+  }, HOLD);
+})();
