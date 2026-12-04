@@ -1173,3 +1173,38 @@ img, svg { display: block; max-width: 100%; }
   }
   .opento-rotator { justify-items: center; }
 }
+
+/* ---------- About: stacked aside cards (at a glance + education) ---------- */
+.about-aside {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.education h3 {
+  font-size: .8rem;
+  font-family: var(--font-mono);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1.1rem;
+}
+
+.edu-item { padding-top: 1rem; border-top: 1px solid var(--line); }
+.edu-item:first-of-type { padding-top: 0; border-top: 0; }
+
+.edu-school {
+  margin: 0 0 .25rem;
+  font-weight: 600;
+  font-size: .98rem;
+  color: var(--text);
+}
+
+.edu-meta {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
